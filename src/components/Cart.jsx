@@ -22,7 +22,7 @@ export default function Cart({ cart, increase, decrease, removeFromCart, buy, ca
       <h3 className="total">Total: S/ {total}</h3>
 
       <button className="buy" onClick={buy}>Comprar</button>
-      <button className="cancel" onClick={cancel}>Cancelar</button>
+      <button className="cancel" onClick={cancel}>Vaciar</button>
     </div>
   );
 }
